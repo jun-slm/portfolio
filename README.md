@@ -10,10 +10,9 @@ Ce portfolio rassemble des guides et fiches de commandes issus de mes TP et trav
 
 | Dépôt | Sujet |
 |---|---|
-| [serveur-debian-12](https://github.com/jun-slm/serveur-debian-12) | TP Projet Canterlot : installation et administration d’un serveur Debian 12. |
-| [docker-centos](https://github.com/jun-slm/docker-centos) | Installation de Docker, utilisation d’images et création d’une image personnalisée sur CentOS. |
-| [recuperation-switch-cisco-2960](https://github.com/jun-slm/recuperation-switch-cisco-2960) | Procédure de récupération d’accès et vérifications d’un switch Cisco Catalyst 2960. |
-| [cles-usb-bootables](https://github.com/jun-slm/cles-usb-bootables) | Création et dépannage de clés USB bootables, UEFI / Legacy et partitions. |
+| [serveur-debian-12](https://github.com/jun-slm/serveur-debian-12) | TP Projet Canterlot (BTS SIO) : installation et administration d’un serveur Debian 12. |
+| [recuperation-switch-cisco-2960](https://github.com/jun-slm/recuperation-switch-cisco-2960) | Matériel Réseau (BTS SIO) : procédure de récupération d’accès et vérifications d’un switch Cisco Catalyst 2960. |
+| [postes-de-developpement-linux](https://github.com/jun-slm/postes-de-developpement-linux) | Postes de développement Linux (BUT Info) : machines virtuelles VirtualBox, clés USB bootables et Docker sur CentOS. |
 
 ## Projets de Développement & Analyse
 
