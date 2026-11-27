@@ -1,4 +1,4 @@
-# Portfolio technique — Junaid Saleem
+# Portfolio technique - Junaid Saleem
 
 Étudiant en 1re année de BTS SIO, option SISR, à H3 Hitema (Paris).
 
