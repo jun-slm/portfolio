@@ -14,13 +14,6 @@ Ce portfolio rassemble des guides et fiches de commandes issus de mes TP et trav
 | [recuperation-switch-cisco-2960](https://github.com/jun-slm/recuperation-switch-cisco-2960) | Matériel Réseau (BTS SIO) : procédure de récupération d’accès et vérifications d’un switch Cisco Catalyst 2960. |
 | [postes-de-developpement-linux](https://github.com/jun-slm/postes-de-developpement-linux) | Postes de développement Linux (BUT Info) : machines virtuelles VirtualBox, clés USB bootables et Docker sur CentOS. |
 
-## Fiches de commandes
-
-| Dépôt | Sujet |
-|---|---|
-| [commandes-linux](https://github.com/jun-slm/commandes-linux) | Commandes Linux Debian / CentOS : paquets, services, réseau et utilisateurs. |
-| [commandes-reseau-cisco](https://github.com/jun-slm/commandes-reseau-cisco) | Bases TCP/IP et commandes Cisco IOS : VLAN et vérifications. |
-
 ## Contact
 
 - LinkedIn : [junaidsaleem-contact](https://linkedin.com/in/junaidsaleem-contact)
